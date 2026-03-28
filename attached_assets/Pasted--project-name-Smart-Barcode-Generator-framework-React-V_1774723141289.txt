@@ -1,0 +1,97 @@
+{
+  "project": {
+    "name": "Smart Barcode Generator",
+    "framework": "React + Vite",
+    "description": "A professional barcode generator system for supermarkets, malls, and general use with customizable design, product encoding, and local storage persistence."
+  },
+  "features": [
+    "Generate barcode from text, product details, URLs, images metadata",
+    "Support product barcode (name, price, category, SKU, description)",
+    "Encode full product data inside barcode (JSON format)",
+    "Display barcode value when scanned",
+    "Bulk barcode generation (CSV upload)",
+    "Download barcode as PNG",
+    "Custom barcode styles (color, width, height, margin)",
+    "Show numbers below barcode (mandatory)",
+    "Add corner design elements (logo, shapes, patterns)",
+    "Save all generated barcodes in localStorage",
+    "Persistent data storage (no database required)",
+    "History page to view/download previous barcodes",
+    "Search + filter stored barcodes",
+    "Dark mode UI",
+    "Responsive design (mobile + desktop)"
+  ],
+  "pages": [
+    "Dashboard",
+    "Generate Barcode",
+    "Bulk Upload",
+    "History",
+    "Settings"
+  ],
+  "ui_design": {
+    "style": "Modern SaaS UI",
+    "theme": "Gradient + glassmorphism",
+    "font": "Poppins",
+    "colors": ["#0f172a", "#6366f1", "#22c55e", "#f59e0b"],
+    "components": [
+      "Sidebar navigation",
+      "Card-based layout",
+      "Animated buttons",
+      "Live barcode preview",
+      "Drag & drop upload",
+      "Progress indicators"
+    ]
+  },
+  "barcode": {
+    "library": "jsbarcode",
+    "types": ["CODE128", "EAN13", "UPC"],
+    "features": [
+      "Display numbers below barcode",
+      "Custom width & height",
+      "Custom color",
+      "Margin control",
+      "Label text support",
+      "Logo/corner decorations overlay"
+    ]
+  },
+  "data_encoding": {
+    "format": "JSON",
+    "example": {
+      "name": "Product Name",
+      "price": "100",
+      "category": "Food",
+      "sku": "SKU123",
+      "description": "Sample product"
+    }
+  },
+  "storage": {
+    "type": "localStorage",
+    "keys": ["barcodes"],
+    "features": [
+      "Save generated barcode",
+      "Retrieve on reload",
+      "Delete/edit records",
+      "Persistent lifetime storage"
+    ]
+  },
+  "bulk_upload": {
+    "format": "CSV",
+    "fields": ["name", "price", "category", "sku", "description"],
+    "output": "Multiple barcode generation"
+  },
+  "integration": {
+    "frontend_only": true,
+    "no_backend": true
+  },
+  "scripts": {
+    "start": "npm run dev",
+    "build": "npm run build"
+  },
+  "extras": [
+    "Add toast notifications",
+    "Add loading spinner",
+    "Add copy barcode value button",
+    "Add export all barcodes feature",
+    "Add print barcode option"
+  ]
+}

@@ -16,6 +16,16 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Smart Barcode Generator (`artifacts/barcode-generator`)
+Frontend-only React + Vite app for professional barcode generation.
+- **Pages**: Dashboard, Generate, Bulk Upload, History, Settings
+- **Barcode library**: jsbarcode (CODE128, EAN13, UPC)
+- **Storage**: localStorage (no backend required)
+- **Features**: single barcode generation, CSV bulk upload, PNG download, ZIP bulk download, history with search/filter, dark mode, responsive design
+- **Dependencies**: jsbarcode, papaparse, jszip, file-saver, framer-motion, react-dropzone, react-hook-form, date-fns
+
 ## Structure
 
 ```text

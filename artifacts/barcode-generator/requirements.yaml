@@ -1,0 +1,22 @@
+packages:
+  "jsbarcode": "Core barcode generation library"
+  "react-dropzone": "Drag and drop for CSV bulk upload"
+  "papaparse": "CSV parsing for bulk generation"
+  "jszip": "Zipping multiple barcodes for bulk download"
+  "file-saver": "Saving generated zip files to disk"
+  "framer-motion": "Smooth page transitions and glassmorphism micro-interactions"
+  "date-fns": "Human-readable date formatting for history"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod integration for form validation"
+  "@types/papaparse": "Types for papaparse"
+  "@types/file-saver": "Types for file-saver"
+
+images:
+  - path: "artifacts/barcode-generator/public/images/dashboard-bg.png"
+    description: "Abstract dark purple and indigo gradient mesh with subtle glassmorphism and geometric lines"
+    aspect_ratio: "16:9"
+
+notes:
+  - Data is persisted entirely in localStorage since no backend is provided.
+  - Using JSZip and FileSaver for bulk downloads entirely on the client side.
+  - jsbarcode supports rendering directly to an offscreen canvas for PNG downloads.
